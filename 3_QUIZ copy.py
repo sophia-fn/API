@@ -192,7 +192,7 @@ while True:
     total_pontos=total_pontos+pontos
     resumo.append((tema, nivel, pontos))
     print('')
-    print(f'A sua pontuação neste quiz é de: {total_pontos}/100!'.center(100))
+    print(f'A sua pontuação é de: {total_pontos}!'.center(100))
     if total_pontos>70:
         print('===== 🎉 Muitos parabéns! Ótima pontuação!🎉 ====='.center(100))
     else:
